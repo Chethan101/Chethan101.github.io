@@ -100,8 +100,7 @@ h2 { margin: 0 0 28px; font-size: clamp(28px, 3.4vw, 38px); letter-spacing: -.03
 
 /* project cards */
 .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
-.grid > .card { grid-column: span 2; }
-.grid > .card:nth-child(5), .grid > .card:nth-child(6) { grid-column: span 3; }   /* last row: two equal cards */
+.grid > .card { grid-column: span 3; }   /* featured card on top, then a 2 x 2 grid */
 .card { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); transition: transform .2s, box-shadow .2s, border-color .2s; }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
 .grid > .card.wide { grid-column: span 6; display: grid; grid-template-columns: 1fr 1.25fr; }
@@ -162,7 +161,7 @@ footer a:hover { color: var(--accent); }
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; gap: 40px; }
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .grid > .card, .grid > .card:nth-child(5), .grid > .card:nth-child(6) { grid-column: span 1; }
+  .grid > .card { grid-column: span 1; }
   .grid > .card.wide { grid-column: span 2; grid-template-columns: 1fr; }
   .card.wide .cover { min-height: 170px; }
   .tiles { grid-template-columns: repeat(2, 1fr); }
