@@ -24,9 +24,29 @@ const spy = new IntersectionObserver((entries) => entries.forEach((e) => {
 }), { rootMargin: "-45% 0px -50% 0px" });
 $$("main section[id]").forEach((s) => spy.observe(s));
 
-// gentle fade-in on scroll
+// fade-in on scroll (siblings appear one after another) + count-up numbers
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countUp(el) {
+  const end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0);
+  const pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
+  if (reduced) { el.textContent = pre + end.toFixed(dec) + suf; return; }
+  const t0 = performance.now();
+  const step = (now) => {
+    const p = Math.min(1, (now - t0) / 1200), v = end * (1 - Math.pow(1 - p, 3));
+    el.textContent = pre + v.toFixed(dec) + suf;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+$$(".reveal").forEach((el) => {
+  const sibs = [...el.parentElement.children].filter((c) => c.classList.contains("reveal"));
+  el.style.transitionDelay = Math.min(sibs.indexOf(el), 5) * 70 + "ms";
+});
 const io = new IntersectionObserver((entries) => entries.forEach((e) => {
-  if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  if (!e.isIntersecting) return;
+  e.target.classList.add("in");
+  e.target.querySelectorAll("[data-count]").forEach(countUp);
+  io.unobserve(e.target);
 }), { threshold: 0.1 });
 $$(".reveal").forEach((el) => io.observe(el));
 
