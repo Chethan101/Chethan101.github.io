@@ -65,12 +65,14 @@ function toast(msg) {
   t.textContent = msg; t.classList.add("show");
   clearTimeout(toast.timer); toast.timer = setTimeout(() => t.classList.remove("show"), 1800);
 }
-$("#copyEmail").onclick = async () => {
-  const email = "chethanv765@gmail.com";
-  try { await navigator.clipboard.writeText(email); } catch {
-    const a = Object.assign(document.createElement("textarea"), { value: email });
+const EMAIL = "chethanv765@gmail.com";
+async function copyEmail() {
+  try { await navigator.clipboard.writeText(EMAIL); } catch {
+    const a = Object.assign(document.createElement("textarea"), { value: EMAIL });
     document.body.append(a); a.select(); document.execCommand("copy"); a.remove();
   }
-  toast("Email copied");
-};
+}
+$("#copyEmail").onclick = async () => { await copyEmail(); toast("Email copied"); };
+// email links open Gmail compose in a new tab; the address is also copied, for people who use another mail app
+$$(".mail-link").forEach((a) => a.addEventListener("click", () => { copyEmail(); toast("Opening Gmail · address copied: " + EMAIL); }));
 $("#year").textContent = new Date().getFullYear();
