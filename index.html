@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chethan V — AI Engineer</title>
+  <meta name="description" content="Chethan V — Generative AI Intern at NTT DATA and final-year CSE (AI & ML) student. Multi-agent LLM systems, RAG pipelines and production Python backends.">
+  <meta property="og:title" content="Chethan V — AI Engineer">
+  <meta property="og:description" content="Multi-agent LLM systems, RAG pipelines and production Python backends.">
+  <meta property="og:url" content="https://chethan101.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#top">Chethan V</a>
+      <nav class="links" id="links">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+        <a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+        <a class="btn small" href="assets/Chethan-V-Resume.pdf" download>Resume</a>
+        <button class="icon-btn menu" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow reveal">AI Engineer · Bengaluru, India</p>
+      <h1 class="reveal">I build multi-agent LLM systems, RAG pipelines and the backends that run them in production.</h1>
+      <p class="lead reveal">Final-year B.E. Computer Science (AI &amp; ML) Honors student (CGPA 9.11), currently a Generative AI Intern at NTT DATA.</p>
+      <div class="cta reveal">
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn ghost" href="mailto:chethanv765@gmail.com">Get in touch</a>
+      </div>
+      <dl class="stats reveal">
+        <div><dt>9.11</dt><dd>CGPA (out of 10)</dd></div>
+        <div><dt>8</dt><dd>public repositories on GitHub</dd></div>
+        <div><dt>~1 s</dt><dd>response time for simple queries in Nexus</dd></div>
+        <div><dt>6</dt><dd>featured projects across AI and security</dd></div>
+      </dl>
+    </section>
+
+    <section id="about" class="section wrap">
+      <h2 class="reveal">About</h2>
+      <div class="about">
+        <div class="reveal">
+          <p>I'm a final-year Computer Science (AI &amp; ML) Honors student at Global Academy of Technology, Bengaluru, currently doing a Generative AI internship at NTT DATA.</p>
+          <p>My focus is the engineering side of AI: agents that use tools reliably, retrieval that keeps answers grounded, and backends fast enough that users don't wait. I pick up new frameworks directly from their documentation — most recently LangGraph, MCP and Deep Agents.</p>
+          <p>Alongside AI, I've built security systems: federated threat detection, invisible watermarking with blockchain proof of ownership, and spoof-resistant voice authentication.</p>
+        </div>
+        <ul class="facts reveal">
+          <li><span>Current role</span>Generative AI Intern, NTT DATA</li>
+          <li><span>Education</span>B.E. CSE (AI &amp; ML), 2023 – 2027</li>
+          <li><span>Focus</span>LLM agents · RAG · Python backends</li>
+          <li><span>Location</span>Bengaluru, India</li>
+          <li><span>GitHub</span><a href="https://github.com/Chethan101" target="_blank" rel="noopener">github.com/Chethan101</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section wrap">
+      <h2 class="reveal">Experience</h2>
+      <article class="job reveal">
+        <div class="job-head">
+          <div><h3>Generative AI Intern</h3><p class="org">NTT DATA · Bengaluru</p></div>
+          <span class="when">Jul 2026 – Present</span>
+        </div>
+        <ul>
+          <li>Contributing to an LLM-based learning assistant, working on tool-using agents (LangGraph, MCP) and retrieval over course content.</li>
+          <li>Working with a Python/Flask backend and REST APIs, deployed with Docker on AWS.</li>
+        </ul>
+        <p class="tags">LangGraph · MCP · RAG · Flask · Docker · AWS</p>
+      </article>
+      <article class="job reveal">
+        <div class="job-head">
+          <div><h3>B.E. Computer Science &amp; Engineering (AI &amp; ML), Honors</h3><p class="org">Global Academy of Technology, Bengaluru (VTU)</p></div>
+          <span class="when">2023 – 2027</span>
+        </div>
+        <p class="muted">CGPA 9.11 / 10 · PUC 96.16% (2023) · SSLC 90.24% (2021)</p>
+        <p class="muted small">Certifications: AI Fundamentals (IBM), ML Foundations (Infosys), Networking Basics (Cisco), Linux System Administration (Udemy) · District-level badminton (2022)</p>
+      </article>
+    </section>
+
+    <section id="projects" class="section wrap">
+      <div class="sec-head">
+        <h2 class="reveal">Selected projects</h2>
+        <div class="filters reveal" id="filters">
+          <button class="on" data-f="all">All</button><button data-f="ai">AI &amp; LLMs</button>
+          <button data-f="sec">Security</button><button data-f="ml">Machine Learning</button>
+        </div>
+      </div>
+
+      <article class="feature reveal" data-cat="ai">
+        <div class="f-text">
+          <p class="kicker">Featured · Live</p>
+          <h3><a href="https://github.com/Chethan101/multi-agent-chatbot" target="_blank" rel="noopener">Nexus — Multi-Agent Chatbot System</a></h3>
+          <p>A domain-agnostic assistant. A Planner answers simple questions directly or designs a team of one to three specialist agents, created on the fly from a Pydantic-validated JSON plan. The experts research in parallel using live web search and RAG over uploaded PDFs; a Checker verifies their claims, and an Answer agent streams a single reply with citations and a confidence level.</p>
+          <ul>
+            <li>Response time reduced from 10–18 s to about 1 s for simple queries and about 5 s for verified multi-agent answers</li>
+            <li>SSE token streaming, speculative parallel search and concurrent verification</li>
+            <li>FastAPI backend and installable PWA, containerised with Docker, deployed on Render</li>
+          </ul>
+          <p class="tags">Python · LangChain · FastAPI · asyncio · FAISS · Gemini · Docker</p>
+          <div class="f-links">
+            <a class="btn small" href="https://github.com/Chethan101/multi-agent-chatbot" target="_blank" rel="noopener">Source code</a>
+            <a class="btn small ghost" href="https://nexus-zhdy.onrender.com" target="_blank" rel="noopener">Live demo</a>
+            <a class="text-link" href="https://github.com/Chethan101/Multi-Agent-Chatbot-System" target="_blank" rel="noopener">Earlier version (LangGraph)</a>
+          </div>
+        </div>
+        <figure class="arch" aria-label="Nexus architecture">
+          <div class="a-node">Planner</div>
+          <div class="a-line"></div>
+          <div class="a-row"><div class="a-node sub">Expert</div><div class="a-node sub">Expert</div><div class="a-node sub">Expert</div></div>
+          <div class="a-line"></div>
+          <div class="a-node">Checker</div>
+          <div class="a-line"></div>
+          <div class="a-node strong">Answer · sources · confidence</div>
+          <figcaption>Request flow</figcaption>
+        </figure>
+      </article>
+
+      <div class="grid">
+        <a class="proj reveal" data-cat="sec" href="https://github.com/Chethan101/hybrid-copyright-dwt-dct" target="_blank" rel="noopener">
+          <p class="kicker">Security · Computer Vision · Blockchain</p>
+          <h3>Hybrid Copyright Protection</h3>
+          <p>Invisible DWT-DCT spread-spectrum watermarking embeds ownership data in images; Solidity smart contracts record proof of ownership; perceptual hashing and ORB feature matching with RANSAC detect re-uploads and tampering.</p>
+          <p class="tags">Python · OpenCV · Flask · React · Solidity · Hardhat</p>
+          <span class="go">View repository →</span>
+        </a>
+        <div class="proj reveal" data-cat="sec">
+          <p class="kicker">Security · Speech · IoT</p>
+          <h3>SecureVoice TEE</h3>
+          <p>Voice authentication for IoT devices with a modelled TrustZone secure world: speaker matching, a trained anti-spoofing model and single-use challenge phrases, with secure boot, sealed storage, signatures and remote attestation. Includes an attack suite (impostor, replay, synthetic voice) and measured error rates.</p>
+          <p class="tags">Python · sherpa-onnx · ONNX Runtime · scikit-learn · cryptography · Flask</p>
+          <span class="go muted">Private repository · demo on request</span>
+        </div>
+        <a class="proj reveal" data-cat="sec ml" href="https://github.com/Chethan101/fed-threat-detect" target="_blank" rel="noopener">
+          <p class="kicker">Security · Federated Learning</p>
+          <h3>Federated Cyber-Threat Detection</h3>
+          <p>Real-time intrusion detection in which models train on distributed edge nodes and share only weights through FedAvg, so raw data never leaves the device. Gradient clipping for differential privacy and a live dashboard classifying DDoS, brute-force, exfiltration, probe, R2L and U2R attacks.</p>
+          <p class="tags">Python · Federated Learning · FedAvg · Flask · NSL-KDD / CIC-IDS</p>
+          <span class="go">View repository →</span>
+        </a>
+        <a class="proj reveal" data-cat="ml" href="https://github.com/Chethan101/AI-ML-Commercialization-Decision-Engine" target="_blank" rel="noopener">
+          <p class="kicker">Machine Learning · Explainable AI</p>
+          <h3>AI/ML Commercialization Decision Engine</h3>
+          <p>Recommends whether an AI product concept should proceed as an MVP, pilot, reusable asset, incubation or archive. Benchmarks Logistic Regression, Random Forest, Decision Tree and XGBoost on macro-F1 over 460 synthetic concepts in 10 industries, with readiness scores and SHAP explanations.</p>
+          <p class="tags">Python · scikit-learn · XGBoost · SHAP · Pandas</p>
+          <span class="go">View repository →</span>
+        </a>
+        <a class="proj reveal" data-cat="ml ai" href="https://github.com/Chethan101/SmartMail-AI" target="_blank" rel="noopener">
+          <p class="kicker">NLP · Full-Stack</p>
+          <h3>SmartMail-AI</h3>
+          <p>Classifies emails and predicts their priority (high, medium, low) from subject and body. An NLP pipeline (tokenisation, stop-word removal, lemmatisation, TF-IDF) feeds supervised models served in real time through FastAPI, with a React dashboard.</p>
+          <p class="tags">Python · scikit-learn · NLTK · FastAPI · React · SQLAlchemy</p>
+          <span class="go">View repository →</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="skills" class="section wrap">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills reveal">
+        <div><h4>LLMs &amp; Agents</h4><p>LLM agents, tool calling, structured outputs, prompt engineering, RAG, embeddings, FAISS, semantic search, LangChain, LangGraph, MCP</p></div>
+        <div><h4>Backend &amp; Data</h4><p>Python, FastAPI, Flask, Django, REST APIs, SQL, SQLite, schema design, React, JavaScript</p></div>
+        <div><h4>Cloud &amp; DevOps</h4><p>AWS, Docker, Kubernetes, Azure, Linux, shell scripting, CI/CD, Git, Postman</p></div>
+        <div><h4>ML &amp; Foundations</h4><p>PyTorch, scikit-learn, OpenCV, Pandas · DSA, OOP, DBMS, operating systems, system design · Java, C++, C</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap contact reveal">
+      <h2>Contact</h2>
+      <p class="lead">I'm open to AI engineering, LLM and backend roles. The fastest way to reach me is email.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:chethanv765@gmail.com">chethanv765@gmail.com</a>
+        <button class="btn ghost" id="copyEmail">Copy email</button>
+      </div>
+      <p class="socials">
+        <a href="https://linkedin.com/in/chethanv01" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Chethan101" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Chethan-V-Resume.pdf" download>Resume (PDF)</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year">2026</span> Chethan V</footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="main.js"></script>
+</body>
+</html>
