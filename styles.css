@@ -100,7 +100,7 @@ h2 { margin: 0 0 28px; font-size: clamp(28px, 3.4vw, 38px); letter-spacing: -.03
 
 /* project cards */
 .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
-.grid > .card { grid-column: span 3; }   /* featured card on top, then a 2 x 2 grid */
+.grid > .card { grid-column: span 3; }   /* two featured cards on top, then a 2 x 2 grid */
 .card { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); transition: transform .2s, box-shadow .2s, border-color .2s; }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
 .grid > .card.wide { grid-column: span 6; display: grid; grid-template-columns: 1fr 1.25fr; }
@@ -129,7 +129,9 @@ h2 { margin: 0 0 28px; font-size: clamp(28px, 3.4vw, 38px); letter-spacing: -.03
 details { margin-top: 14px; font-size: 14.5px; color: var(--muted); }
 summary { cursor: pointer; font-weight: 600; color: var(--accent); width: fit-content; }
 details ul { margin: 8px 0 0; padding-left: 18px; }
-.actions { display: flex; gap: 10px; margin-top: 18px; }
+.actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.actions .btn { white-space: nowrap; }
+.actions + .note { margin-top: 10px; }
 .note { margin: 12px 0 0; font-size: 13.5px; color: var(--dim); }
 .note a { color: var(--accent); font-weight: 600; }
 .note a:hover { text-decoration: underline; }
