@@ -66,7 +66,7 @@
     <!-- STATS -->
     <section class="wrap stats reveal">
       <div><b data-count="9.11" data-dec="2">0</b><span>CGPA</span></div>
-      <div><b data-count="6">0</b><span>featured projects</span></div>
+      <div><b data-count="7">0</b><span>featured projects</span></div>
       <div><b data-count="1" data-prefix="~" data-suffix="s">0</b><span>Nexus simple answers</span></div>
       <div><b data-count="4">0</b><span>agent roles in Nexus</span></div>
     </section>
@@ -152,6 +152,28 @@
               <a class="btn small ghost" href="https://github.com/Chethan101/securereview-demo/pull/1" target="_blank" rel="noopener">Example review</a>
             </div>
             <p class="note">Scanning works without a login. The first visit can take up to a minute.</p>
+          </div>
+        </article>
+
+        <article class="card wide reveal" data-cat="sec ml">
+          <div class="cover c-rose">
+            <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h.01M18 14h.01M9.5 14h5"/></svg>
+            <div class="metric"><b>Every 55 keys</b><span>a new risk score for the session</span></div>
+          </div>
+          <div class="card-body">
+            <h3>SameHands — Intruder Detection by Typing</h3>
+            <p>Notices when someone else takes over a logged-in session, from the way they type, and asks for a passkey. Built into a demo bank that learns each user's typing rhythm.</p>
+            <div class="chips"><span>FastAPI</span><span>React</span><span>WebSockets</span><span>Redis Streams</span><span>PostgreSQL</span><span>Passkeys</span></div>
+            <details><summary>More</summary><ul>
+              <li>Turns every 55 key presses into 37 timing features and adds up the suspicion over time (CUSUM); which keys were pressed is never recorded</li>
+              <li>Live scoring in a separate worker, and a staff dashboard with a live risk graph</li>
+              <li>Load test with 200 simulated users on one laptop: 95% of scores ready within 150 ms</li>
+              <li>120+ Python tests run on GitHub Actions, also with PostgreSQL and Redis</li>
+            </ul></details>
+            <div class="actions">
+              <a class="btn small" href="https://github.com/Chethan101/typing-based-intruder-detection" target="_blank" rel="noopener">Code</a>
+            </div>
+            <p class="note">Runs locally with Docker Compose.</p>
           </div>
         </article>
 
